@@ -2,4 +2,4 @@
 
 A basic Contact Manager made with React + vite.
 
-**Live link:-** To be added soon
+**Live link:-** [https://contactmanager-react-basic.vercel.app/](https://contactmanager-react-basic.vercel.app/)
